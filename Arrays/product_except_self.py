@@ -23,6 +23,8 @@ class Solution:
     # We only use two additional variables (prefix and postfix).
     # The output array (res) requires O(n) space.
 
+    from typing import List
+
     def productExceptSelf(self, nums: List[int]) -> List[int]:
 
         # Initialise the output array with 1.

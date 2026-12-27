@@ -18,6 +18,7 @@
 # We do not need to know the exact maximum on the opposite side.
 # We only need to know that a sufficiently tall boundary exists.
 
+from typing import List
 
 class Solution:
     def trap(self, height: List[int]) -> int:

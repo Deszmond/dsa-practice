@@ -14,6 +14,8 @@
 # Key Insight: Only the most recent occurrence needs to be stored,
 # because it will always be closest to the next occurrence.
 
+from typing import List
+
 class Solution:
     def containsNearbyDuplicate(self, nums: List[int], k: int) -> bool:
 

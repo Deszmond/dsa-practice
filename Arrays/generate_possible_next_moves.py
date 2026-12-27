@@ -1,3 +1,5 @@
+from typing import List
+
 class Solution:
     # Problem: Find every possible next state by flipping
     # two consecutive '+' characters into '--'.

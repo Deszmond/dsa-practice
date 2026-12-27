@@ -13,6 +13,8 @@
 #
 # Space Complexity: O(n) for the encoded string and decoded output.
 
+from typing import List
+
 class Solution:
 
     def encode(self, strs: List[str]) -> str:
